@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zita-Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 헤더 및 네비게이션 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Zita-Portfolio</h1>
+                <p>Zita Demo</p>
+            </div>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#testimonial" class="nav-link">Testimonial</a></li>
+                    <li><a href="#skill" class="nav-link">Skill</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section class="hero" id="home">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=1000&fit=crop" alt="Hero Image">
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="skill-item">DESIGN</h2>
+                <h2 class="skill-item">DEVELOP</h2>
+                <h2 class="skill-item">MARKETING</h2>
+                <h2 class="skill-item">WORDPRESS</h2>
+                <h2 class="skill-item">ELEMENTOR</h2>
+            </div>
+            <div class="hero-frame"></div>
+        </div>
+    </section>
+
+    <!-- About 섹션 -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-title">
+                    <h2>ABOUT</h2>
+                    <div class="about-frame"></div>
+                </div>
+                <div class="about-card">
+                    <div class="card-header">
+                        <span class="card-icon">📝</span>
+                        <span class="card-title">My Post</span>
+                    </div>
+                    <div class="card-body">
+                        <p>A <strong>Tech Guy</strong> elementum nec sapien ut luctus. Pellentesque ut lobortis massa. Proin vel interdum magna, vulputate pretium erat. Ut facilisis venenatis leo in finibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Ut eu tempus enim, quis pulvinar felis. Curabitur placerat sapien et velit auctor, efficitur laoreet massa semper. Nulla pellentesque nunc et mattis consequat. Sed at nisl ligula. Aliquam finibus pellentesque urna, in aliquet tellus.</p>
+                    </div>
+                    <div class="signature">Jeff Benny</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio 섹션 -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="portfolio-title">
+                <h2>PORTFOLIO</h2>
+                <div class="portfolio-frame"></div>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&h=400&fit=crop" alt="Portfolio 1">
+                    <div class="portfolio-overlay">
+                        <h3>Project 1</h3>
+                        <p>Creative Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400&h=400&fit=crop" alt="Portfolio 2">
+                    <div class="portfolio-overlay">
+                        <h3>Project 2</h3>
+                        <p>Interior Design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=400&fit=crop" alt="Portfolio 3">
+                    <div class="portfolio-overlay">
+                        <h3>Project 3</h3>
+                        <p>Brand Identity</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=400&h=400&fit=crop" alt="Portfolio 4">
+                    <div class="portfolio-overlay">
+                        <h3>Project 4</h3>
+                        <p>Art & Design</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial 섹션 -->
+    <section class="testimonial" id="testimonial">
+        <div class="container">
+            <h2>TESTIMONIAL</h2>
+            <div class="testimonial-content">
+                <div class="testimonial-card">
+                    <p>"Outstanding work! The attention to detail and creativity exceeded our expectations."</p>
+                    <h4>- Sarah Johnson</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Professional, timely, and exceptional quality. Highly recommended!"</p>
+                    <h4>- Michael Chen</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill 섹션 -->
+    <section class="skill" id="skill">
+        <div class="container">
+            <h2>SKILLS</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Web Design</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Development</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Marketing</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>WordPress</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>CONTACT</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Zita-Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
